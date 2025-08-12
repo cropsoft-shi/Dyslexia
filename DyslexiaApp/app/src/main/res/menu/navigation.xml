@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/AAA"
+        android:title="设备"
+        android:icon="@drawable/xs"
+        >
+    </item>
+    <item
+        android:id="@+id/BBB"
+        android:title="显示"
+        android:icon="@drawable/sb"
+
+        android:backgroundTint="#1A96E9"
+        >
+    </item>
+    <item
+        android:id="@+id/CCC"
+        android:title="阅读"
+        android:icon="@drawable/re"
+        android:backgroundTint="#7B68EE"
+        app:showAsAction="ifRoom"
+        >
+    </item>
+<!--    <item-->
+<!--        android:id="@+id/DDD"-->
+<!--        android:title="我的"-->
+<!--        android:icon="@drawable/md"-->
+<!--        >-->
+<!--    </item>-->
+</menu>

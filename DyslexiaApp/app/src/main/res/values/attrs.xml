@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <attr name="showYAxis" format="boolean" />
+    <attr name="yAxisColor" format="reference|color" />
+    <attr name="yAxisWidth" format="dimension" />
+    <attr name="showYText" format="boolean" />
+    <attr name="yTextColor" format="reference|color" />
+    <attr name="yTextSize" format="dimension" />
+    <attr name="yTextAlign" format="enum" >
+        <enum name="left" value="0" />
+        <enum name="center" value="1" />
+        <enum name="right" value="2" />
+    </attr>
+    <attr name="showYScaleLine" format="boolean" />
+    <attr name="yScaleLineColor" format="reference|color" />
+    <attr name="yScaleLineWidth" format="dimension" />
+    <attr name="yScaleLineLength" format="dimension" />
+
+    <attr name="limitLineColor" format="reference|color" />
+    <attr name="limitLineWidth" format="dimension" />
+    <attr name="limitLineLength" format="dimension" />
+    <attr name="limitLineSpace" format="dimension" />
+
+    <attr name="lineChartWidth" format="dimension" />
+    <attr name="lineChartColor" format="reference|color" />
+    <attr name="lineChartPaddingStart" format="dimension" />
+    <attr name="drawCurve" format="boolean" />
+    <attr name="lineChartBgColor" format="reference|color" />
+
+
+    <declare-styleable name="LiveLineChartView">
+        <!-- 是否显示Y轴 -->
+        <attr name="showYAxis" />
+        <!-- Y轴颜色 -->
+        <attr name="yAxisColor"/>
+        <!-- Y轴线宽 -->
+        <attr name="yAxisWidth"/>
+        <!-- 是否显示Y轴文字 -->
+        <attr name="showYText"/>
+        <!-- Y轴文字颜色 -->
+        <attr name="yTextColor"/>
+        <!-- Y轴文字尺寸 -->
+        <attr name="yTextSize"/>
+        <!-- Y轴文字位置 -->
+        <attr name="yTextAlign"/>
+        <!-- 是否显示Y轴刻度线 -->
+        <attr name="showYScaleLine"/>
+        <!-- Y轴刻度线颜色 -->
+        <attr name="yScaleLineColor"/>
+        <!-- Y轴刻度线线宽 -->
+        <attr name="yScaleLineWidth" />
+        <!-- Y轴刻度线长度 -->
+        <attr name="yScaleLineLength" />
+
+        <attr name="limitLineColor" />
+        <attr name="limitLineWidth" />
+        <attr name="limitLineLength" />
+        <attr name="limitLineSpace" />
+
+        <!-- 折线宽度 -->
+        <attr name="lineChartWidth"/>
+        <!-- 折线颜色 -->
+        <attr name="lineChartColor"/>
+        <!-- 折线区域距离左边的距离 -->
+        <attr name="lineChartPaddingStart" />
+        <!-- 背景颜色 -->
+        <attr name="lineChartBgColor" />
+        <!-- 绘制曲线 -->
+        <attr name="drawCurve" />
+
+        <attr name="xLimitLineCount" format="integer" />
+        <attr name="yLimitLineCount" format="integer" />
+        <attr name="pointSpace" format="dimension" />
+    </declare-styleable>
+   
+
+</resources>

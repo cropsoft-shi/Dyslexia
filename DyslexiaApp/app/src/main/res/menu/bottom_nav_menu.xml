@@ -1,0 +1,30 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:title="设备"
+        android:backgroundTint="#1A96E9"
+
+        />
+
+    <item
+        android:id="@+id/navigation_statistics"
+        android:title="显示"
+        android:backgroundTint="#1A96E9"
+
+        />
+
+    <item
+        android:id="@+id/navigation_notifications"
+        android:title="阅读"
+        android:backgroundTint="#1A96E9"
+
+        />
+
+<!--    <item-->
+<!--        android:id="@+id/navigation_myset"-->
+<!--        android:title="我的"-->
+<!--        android:backgroundTint="#1A96E9"-->
+<!--        />-->
+</menu>

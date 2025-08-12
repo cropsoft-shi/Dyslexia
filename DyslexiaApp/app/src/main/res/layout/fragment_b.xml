@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- 新增采集按钮 -->
+    <Button
+        android:id="@+id/startCollectionButton"
+        android:layout_width="188dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="开始采集" />
+
+    <!-- 新增采集时间显示 -->
+    <TextView
+        android:id="@+id/collectionTimeTextView"
+        android:layout_width="266dp"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="尚未开始采集"
+        android:gravity="center"
+        android:textSize="18sp" />
+
+    <!-- 原有功能 -->
+    <Button
+        android:id="@+id/predictButton"
+        android:layout_width="188dp"
+        android:layout_height="62dp"
+        android:gravity="center"
+        android:text="获取预测结果" />
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="234dp"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="预测结果将在这里显示"
+        android:gravity="center"
+        android:textSize="18sp" />
+
+
+</LinearLayout>
